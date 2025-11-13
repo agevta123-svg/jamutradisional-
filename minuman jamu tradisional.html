@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jamu Tradisional Indonesia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --hijau-tua: #4a772f;
+      --hijau-muda: #7fb069;
+      --krem: #fff8e1;
+      --card: #fffdf8;
+      --teks: #3e3e3e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--krem);
+      color: var(--teks);
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--hijau-tua), var(--hijau-muda));
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    nav button {
+      background: rgba(255,255,255,0.15);
+      border: none;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    nav button:hover,
+    nav button.active {
+      background: white;
+      color: var(--hijau-tua);
+      transform: scale(1.05);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      position: relative;
+    }
+
+    section {
+      display: none;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.6s ease forwards;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card {
+      background: var(--card);
+      padding: 18px;
+      margin: 12px 0;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      animation: fadeCard 0.6s ease;
+    }
+
+    @keyframes fadeCard {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    img.responsive {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      transition: transform 0.4s ease;
+    }
+
+    img.responsive:hover {
+      transform: scale(1.03);
+    }
+
+    .banner {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      opacity: 0;
+      transform: scale(1.05);
+      animation: fadeBanner 0.8s ease forwards;
+    }
+
+    @keyframes fadeBanner {
+      from {
+        opacity: 0;
+        transform: scale(1.1);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    h1, h2 {
+      color: var(--hijau-tua);
+    }
+
+    footer {
+      background: var(--hijau-tua);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      border-radius: 10px 10px 0 0;
+      font-size: 14px;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌿 Jamu Tradisional Indonesia 🌿</h1>
+    <nav>
+      <button class="tablink active" data-target="beranda">Beranda</button>
+      <button class="tablink" data-target="informasi">Informasi</button>
+      <button class="tablink" data-target="macam">Macam Jamu</button>
+      <button class="tablink" data-target="sejarah">Sejarah</button>
+      <button class="tablink" data-target="proses">Proses</button>
+      <button class="tablink" data-target="lokasi">Lokasi</button>
+      <button class="tablink" data-target="hasil">Hasil</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BERANDA -->
+    <section id="beranda" class="active">
+      <h2>Jamu Tradisional</h2>
+      <p>Selamat Datang di Website Jamu Tradisional Indonesia.</p>
+<p>‎ </p>
+“Warisan Leluhur, Sehat Alami, dan Berkhasiat Tinggi”
+
+Indonesia dikenal sebagai negeri yang kaya akan rempah dan tanaman obat. Sejak dahulu, jamu tradisional menjadi bagian dari budaya dan gaya hidup masyarakat Nusantara. 
+Ramuan alami yang dibuat dari bahan-bahan seperti kunyit, jahe, temulawak, dan kencur ini dipercaya mampu menjaga kesehatan, meningkatkan daya tahan tubuh, serta mengobati berbagai penyakit secara alami.
+</p>
+          <img src="10.jpg" class="banner" alt="Jamu Tradisional">
+    </section>
+
+    <!-- INFORMASI -->
+    <section id="informasi">
+      <img src="11.jpg" class="banner" alt="Informasi Jamu">
+      <h2>Informasi Umum</h2>
+      <div class="card">
+        <h3>Apa Itu Jamu?</h3>
+        <p>Jamu adalah obat tradisional Indonesia yang terbuat dari ramuan herbal alami, seperti kunyit, jahe, dan temu lawak, yang digunakan secara turun-temurun untuk menjaga kesehatan, mengobati penyakit ringan, dan meningkatkan daya tahan tubuh. Asal katanya diperkirakan berasal dari bahasa Jawa "Djampi" (penyembuhan) atau gabungan dari kata "Jawa" dan "ngramu" (mencampur).
+Jamu merupakan minuman herbal tradisional yang dibuat dari bahan-bahan alami seperti rempah, rimpang, daun, dan buah. </p>
+      </div>
+      <div class="card">
+        <h3>Manfaat Jamu</h3>
+        <ul>
+          <li>Meningkatkan daya tahan tubuh</li>
+          <li>Mengurangi pegal dan kelelahan</li>
+          <li>Melancarkan pencernaan</li>
+          <li>Menghangatkan tubuh</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MACAM JAMU -->
+    <section id="macam">
+      <img src="4.jpg" class="banner" alt="Macam Jamu">
+      <h2>Macam-Macam Jamu</h2>
+      <div class="card">
+        <h3>Beras Kencur</h3>
+        <p>Terbuat dari beras dan kencur, berfungsi menambah nafsu makan dan mengatasi masuk angin.</p>
+        <img src="1.jpg" class="responsive" alt="Beras Kencur">
+      </div>
+      <div class="card">
+        <h3>Kunyit Asam</h3>
+        <p>Terbuat dari kunyit dan asam jawa, membantu mengurangi nyeri haid dan menyegarkan tubuh.</p>
+        <img src="5.jpg" class="responsive" alt="Kunyit Asam">
+      </div>
+      <div class="card">
+        <h3>Temulawak</h3>
+        <p>Bermanfaat untuk menjaga kesehatan hati dan pencernaan.</p>
+        <img src="6.jpg" class="responsive" alt="Temulawak">
+      </div>
+    </section>
+
+    <!-- SEJARAH -->
+    <section id="sejarah">
+      <img src="7.jpg" class="banner" alt="Sejarah Jamu">
+      <h2>Sejarah Jamu</h2>
+      <p>Sejarah panjang jamu dimulai dari pengetahuan leluhur yang memanfaatkan kekayaan alam Indonesia sejak ribuan tahun lalu, terbukti dari relief di Candi Borobudur dan prasasti kuno seperti Madhawapura (1305 M) yang menyebut profesi "acaraki". Dari kalangan keraton, jamu menyebar ke masyarakat umum, kemudian berkembang menjadi industri pada awal abad ke-20, yang semakin modern hingga kini dengan berbagai inovasi.</p>
+
+<p>• Bukti sejarah dan perkembangan awal
+ERA PRA ISLAM : Penggunaan jamu sudah ada sebelum abad ke-9, seperti yang digambarkan dalam relief Karmawibhangga di Candi Borobudur yang menunjukkan aktivitas meracik herbal untuk pengobatan.</p>
+<p>MASA KERAJAAN : Prasasti Madhawapura (1305 M) dari zaman Majapahit mencatat profesi meracik jamu yang disebut acaraki. Di masa Mataram Islam, jamu populer di kalangan keraton dan kemudian menyebar luas ke masyarakat.</p> 
+ZAMAN DAHULU : Pengetahuan jamu diwariskan turun-temurun, dengan setiap generasi menambahkan ramuan baru. Manuskrip kuno seperti Serat Centhini (1814) juga menjadi bukti penting sejarah jamu. 
+
+• Perkembangan modern dan industri
+AWAL ABAD KE 20 : Jamu mulai menjadi komoditas industri pada awal abad ke-20, diawali dengan usaha rumahan. 
+MASA PENJAJAHAN JEPANG : Tradisi jamu kembali populer dan kepercayaan terhadap khasiatnya meningkat melalui pembentukan Komite Jamu Indonesia. 
+INDUSTRI JAMU : Beberapa industri jamu besar didirikan, seperti Jamu Jago dan Nyonya Meneer pada awal tahun 1900-an. 
+INOVASI : Seiring waktu, jamu mulai dikemas dalam bentuk yang lebih praktis seperti pil, tablet, dan bubuk instan. Saat ini, jamu juga dikemas dengan gaya modern untuk menarik kalangan muda, seperti di kafe-kafe kekinian. 
+
+<p>• Pengakuan dan masa kini
+HARI JAMU NASIONAL : 27 Mei ditetapkan sebagai Hari Jamu Nasional pada tahun 2008 untuk memperingati jamu sebagai kearifan lokal Indonesia. 
+PENGAKUAN DUNIA : Jamu telah diajukan sebagai Warisan Budaya Takbenda (WBTb) ke UNESCO. 
+ADAPTASI : Selain bentuk tradisional, kini jamu juga diolah menjadi produk fitofarmaka yang terstandar dan teruji secara ilmiah, serta terus berinovasi untuk menjangkau generasi muda dan pasar global. </p>
+      <div class="card">
+        <img src="13.jpg" class="responsive" alt="Keraton dan Jamu">
+      </div>
+    </section>
+
+    <!-- PROSES -->
+    <section id="proses">
+      <img src="16.jpg" class="banner" alt="Proses Pembuatan Jamu">
+      <h2>Proses Pembuatan Jamu</h2>
+      <ul>
+        <li>BERAS KENCUR
+Siapkan beras: 
+Cuci beras hingga bersih, lalu rendam dalam air semalaman atau minimal 1 jam.
+Siapkan bahan lain: Cuci dan kupas kencur serta jahe (jika digunakan).
+Rebus bahan lain: Masukkan kencur, jahe, gula merah, gula pasir, dan asam jawa ke dalam panci. Tambahkan air dan daun pandan, lalu rebus hingga mendidih.
+Haluskan campuran: Tiriskan air rendaman beras. Blender beras, kencur, dan sedikit air rebusan hingga halus.
+Saring dan campurkan: Saring campuran beras dan kencur ke dalam air rebusan gula. Peras ampasnya untuk mengeluarkan sari-sarinya. Rebus kembali sebentar, kemudian saring jamu. 
+</li>
+        <li>JAMU KUNYIT ASAM 
+        Siapkan bahan: Cuci bersih kunyit, kupas kulitnya, lalu parut atau blender.
+Rebus bahan: Masukkan kunyit parut/halus, asam jawa, gula merah, dan garam ke dalam panci. Tambahkan air, lalu rebus hingga mendidih.
+Saring dan dinginkan: Saring rebusan kunyit, lalu biarkan hingga suhunya turun. </li>
+        <li>JAMU TEMULAWAK 
+        Jamu Temulawak
+Rebus temulawak: Masukkan potongan temulawak yang sudah dicuci ke dalam air, lalu rebus hingga mendidih dan temulawak lunak.
+Tambahkan bahan lain: Setelah temulawak lunak, tambahkan gula merah dan sedikit asam jawa jika diinginkan.
+Saring dan sajikan: Saring air rebusan temulawak, lalu sajikan. </li>
+      </ul>
+      <img src="14.jpg" class="responsive" alt="Langkah Pembuatan Jamu">
+    </section>
+
+    <!-- LOKASI -->
+    <section id="lokasi">
+
+      <h2>Lokasi Penjualan Jamu</h2>
+      <p>Jamu banyak dijual di pasar tradisional, warung jamu, dan kini juga tersedia secara online. Beberapa daerah terkenal dengan produksi jamu, seperti Yogyakarta, Solo, dan Semarang.</p>
+      <iframe src="https://maps.app.goo.gl/8U22NSE8cK85gHMC9?g_st=aw&output=embed" width="100%" height="300" style="border:0;border-radius:10px"></iframe>
+    </section>
+
+    <!-- HASIL -->
+    <section id="hasil">
+      <img src="15.jpg" class="responsive" alt="Hasil Karya Jamu">
+      <h2>Hasil Karya & Dokumentasi</h2>
+      <p>Berikut adalah beberapa hasil karya pembuatan jamu oleh siswa:</p>
+      <div class="card">
+        <img src="8.jpg" class="responsive" alt="Kegiatan Jamu di Sekolah">
+        <p>Kegiatan pembuatan website melibatkan siswa dalam mengenal bahan, proses, dan manfaat jamu.</p>
+              </div>
+      <div class="card">
+        <h3>Anggota Kelompok</h3>
+        <ul>
+          <li>Agevta Yama Jafa C. P. (1)</li>
+          <li>Moh. Rifa Ilmana (23)</li>
+          <li>Muhammad Nibrosul Umam (25)</li>
+          <li>Ranupatma P. (27)</li>
+        </ul>
+      </div>
+    </section>
+      
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Jamu Tradisional Indonesia — Warisan Leluhur untuk Kesehatan Alamiah 🌿</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const buttons = document.querySelectorAll('.tablink');
+    const sections = document.querySelectorAll('main section');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const target = btn.dataset.target;
+        sections.forEach(sec => {
+          if (sec.id === target) {
+            sec.classList.add('active');
+          } else {
+            sec.classList.remove('active');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
